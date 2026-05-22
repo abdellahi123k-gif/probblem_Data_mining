@@ -1,16 +1,25 @@
-# TP4 - K-means Clustering
+# TP4 - KMeans Clustering with RFM Model
 
-## Auteur
-- Nom : Abdellahi Yacoub Emhaimdi
-- Matricule :C26002
+## Dataset
+Online Retail Dataset
 
-## Contenu du projet
-- Notebook contenant la solution
-- Jeux de données utilisés
-- Vidéo de présentation
-
-## Technologies utilisées
+## Technologies
 - Python
 - Pandas
 - Scikit-learn
 - Matplotlib
+- Seaborn
+
+## Project Steps
+1. Data Cleaning
+2. RFM Construction
+3. Feature Scaling
+4. K-Means Clustering
+5. Cluster Interpretation
+
+## Results
+Customer segmentation using RFM and K-Means.
+
+## 🎥 Project Presentation Video
+
+[Watch the Video](https://1drv.ms/v/c/a882db88c01e24aa/IQDHnSjX-IFISY7eGrfSBqCNAYIk53mKa6BeP58AurPtZ40?e=iEqPeh)
